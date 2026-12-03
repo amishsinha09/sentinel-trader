@@ -2,143 +2,143 @@
  "strategy": "2d4388055caf",
  "rules": "LONG when close > sma(sma_trend) AND roc(mom_period) > 0; exit when close < sma(sma_trend); stop 5.0xATR, target 20.0xATR, max hold 250 bars; rank by roc(mom_period)",
  "stop_atr": 5.0,
- "as_of": "2026-12-01",
- "generated": "2026-12-02T10:41:50+00:00",
+ "as_of": "2026-12-03",
+ "generated": "2026-12-03T14:59:13+00:00",
  "symbols": {
   "XLK": {
-   "date": "2026-12-01",
-   "close": 165.54,
+   "date": "2026-12-03",
+   "close": 165.4221,
    "entry": false,
    "exit": true,
-   "rank": -16.2854,
-   "atr": 6.0499,
-   "stop_if_bought": 135.29
+   "rank": -14.1623,
+   "atr": 5.706,
+   "stop_if_bought": 136.89
   },
   "XLF": {
-   "date": "2026-12-01",
-   "close": 56.84,
+   "date": "2026-12-03",
+   "close": 56.305,
    "entry": true,
    "exit": false,
-   "rank": 11.2339,
-   "atr": 0.9203,
-   "stop_if_bought": 52.24
+   "rank": 8.6457,
+   "atr": 0.9241,
+   "stop_if_bought": 51.68
   },
   "XLE": {
-   "date": "2026-12-01",
-   "close": 63.09,
+   "date": "2026-12-03",
+   "close": 63.13,
    "entry": true,
    "exit": false,
-   "rank": 10.2876,
-   "atr": 1.4681,
-   "stop_if_bought": 55.75
+   "rank": 8.8736,
+   "atr": 1.4231,
+   "stop_if_bought": 56.01
   },
   "XLV": {
-   "date": "2026-12-01",
-   "close": 180.79,
+   "date": "2026-12-03",
+   "close": 182.33,
    "entry": true,
    "exit": false,
-   "rank": 24.5098,
-   "atr": 3.3992,
-   "stop_if_bought": 163.79
+   "rank": 20.8805,
+   "atr": 3.3429,
+   "stop_if_bought": 165.62
   },
   "XLI": {
-   "date": "2026-12-01",
-   "close": 170.02,
+   "date": "2026-12-03",
+   "close": 171.63,
    "entry": false,
    "exit": true,
-   "rank": -1.8908,
-   "atr": 3.4199,
-   "stop_if_bought": 152.92
+   "rank": -2.0693,
+   "atr": 3.2772,
+   "stop_if_bought": 155.24
   },
   "XLY": {
-   "date": "2026-12-01",
-   "close": 121.41,
+   "date": "2026-12-03",
+   "close": 120.46,
    "entry": true,
    "exit": false,
-   "rank": 3.6822,
-   "atr": 2.5128,
-   "stop_if_bought": 108.85
+   "rank": 3.1604,
+   "atr": 2.4087,
+   "stop_if_bought": 108.42
   },
   "XLP": {
-   "date": "2026-12-01",
-   "close": 90.52,
+   "date": "2026-12-03",
+   "close": 91.05,
    "entry": true,
    "exit": false,
-   "rank": 12.1197,
-   "atr": 1.4209,
-   "stop_if_bought": 83.42
+   "rank": 12.4875,
+   "atr": 1.4016,
+   "stop_if_bought": 84.04
   },
   "XLU": {
-   "date": "2026-12-01",
-   "close": 43.89,
-   "entry": false,
-   "exit": true,
-   "rank": 1.3554,
-   "atr": 0.5947,
-   "stop_if_bought": 40.92
-  },
-  "XLB": {
-   "date": "2026-12-01",
-   "close": 51.7,
+   "date": "2026-12-03",
+   "close": 44.65,
    "entry": true,
    "exit": false,
-   "rank": 1.1881,
-   "atr": 0.9801,
-   "stop_if_bought": 46.8
+   "rank": 3.0167,
+   "atr": 0.593,
+   "stop_if_bought": 41.68
+  },
+  "XLB": {
+   "date": "2026-12-03",
+   "close": 52.0,
+   "entry": true,
+   "exit": false,
+   "rank": 1.5781,
+   "atr": 0.9446,
+   "stop_if_bought": 47.28
   },
   "IWM": {
-   "date": "2026-12-01",
-   "close": 275.52,
+   "date": "2026-12-03",
+   "close": 274.98,
    "entry": false,
    "exit": true,
-   "rank": -5.0619,
-   "atr": 5.2543,
-   "stop_if_bought": 249.25
+   "rank": -5.3615,
+   "atr": 5.0524,
+   "stop_if_bought": 249.72
   },
   "EFA": {
-   "date": "2026-12-01",
-   "close": 101.0,
+   "date": "2026-12-03",
+   "close": 101.635,
    "entry": false,
    "exit": true,
-   "rank": -2.306,
-   "atr": 1.4007,
-   "stop_if_bought": 94.0
+   "rank": -1.6262,
+   "atr": 1.3347,
+   "stop_if_bought": 94.96
   },
   "EEM": {
-   "date": "2026-12-01",
-   "close": 60.42,
+   "date": "2026-12-03",
+   "close": 60.22,
    "entry": false,
    "exit": true,
-   "rank": -14.2175,
-   "atr": 1.6232,
-   "stop_if_bought": 52.3
+   "rank": -12.398,
+   "atr": 1.5173,
+   "stop_if_bought": 52.63
   },
   "TLT": {
-   "date": "2026-12-01",
-   "close": 79.88,
+   "date": "2026-12-03",
+   "close": 80.0,
    "entry": false,
    "exit": true,
-   "rank": -4.8764,
-   "atr": 0.841,
-   "stop_if_bought": 75.67
+   "rank": -4.5664,
+   "atr": 0.7877,
+   "stop_if_bought": 76.06
   },
   "IEF": {
-   "date": "2026-12-01",
-   "close": 90.52,
+   "date": "2026-12-03",
+   "close": 90.53,
    "entry": false,
    "exit": true,
-   "rank": -2.2863,
-   "atr": 0.5134,
-   "stop_if_bought": 87.95
+   "rank": -2.1509,
+   "atr": 0.4809,
+   "stop_if_bought": 88.13
   },
   "GLD": {
-   "date": "2026-12-01",
-   "close": 330.62,
+   "date": "2026-12-03",
+   "close": 344.51,
    "entry": false,
    "exit": true,
-   "rank": -19.7427,
-   "atr": 7.6199,
-   "stop_if_bought": 292.52
+   "rank": -16.2326,
+   "atr": 7.6351,
+   "stop_if_bought": 306.33
   }
  }
 }

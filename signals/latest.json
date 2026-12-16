@@ -3,7 +3,7 @@
  "rules": "LONG when close > sma(sma_trend) AND roc(mom_period) > 0; exit when close < sma(sma_trend); stop 5.0xATR, target 20.0xATR, max hold 250 bars; rank by roc(mom_period)",
  "stop_atr": 5.0,
  "as_of": "2026-12-14",
- "generated": "2026-12-15T09:58:22+00:00",
+ "generated": "2026-12-16T05:51:47+00:00",
  "symbols": {
   "XLK": {
    "date": "2026-12-14",

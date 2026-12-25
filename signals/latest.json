@@ -3,7 +3,7 @@
  "rules": "LONG when close > sma(sma_trend) AND roc(mom_period) > 0; exit when close < sma(sma_trend); stop 5.0xATR, target 20.0xATR, max hold 250 bars; rank by roc(mom_period)",
  "stop_atr": 5.0,
  "as_of": "2026-12-24",
- "generated": "2026-12-24T18:38:14+00:00",
+ "generated": "2026-12-25T18:38:41+00:00",
  "symbols": {
   "XLK": {
    "date": "2026-12-24",
@@ -29,7 +29,7 @@
    "entry": true,
    "exit": false,
    "rank": 16.7639,
-   "atr": 1.2939,
+   "atr": 1.2942,
    "stop_if_bought": 55.61
   },
   "XLV": {
@@ -47,7 +47,7 @@
    "entry": false,
    "exit": true,
    "rank": -5.8077,
-   "atr": 2.9734,
+   "atr": 2.9739,
    "stop_if_bought": 154.79
   },
   "XLY": {
@@ -133,12 +133,12 @@
   },
   "GLD": {
    "date": "2026-12-24",
-   "close": 332.6,
+   "close": 332.44,
    "entry": false,
    "exit": true,
-   "rank": -10.9815,
-   "atr": 6.7202,
-   "stop_if_bought": 299.0
+   "rank": -11.0243,
+   "atr": 6.7205,
+   "stop_if_bought": 298.84
   }
  }
 }

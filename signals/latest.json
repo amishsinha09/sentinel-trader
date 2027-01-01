@@ -3,142 +3,142 @@
  "rules": "LONG when close > sma(sma_trend) AND roc(mom_period) > 0; exit when close < sma(sma_trend); stop 5.0xATR, target 20.0xATR, max hold 250 bars; rank by roc(mom_period)",
  "stop_atr": 5.0,
  "as_of": "2026-12-31",
- "generated": "2026-12-31T19:45:16+00:00",
+ "generated": "2027-01-01T19:44:06+00:00",
  "symbols": {
   "XLK": {
    "date": "2026-12-31",
-   "close": 162.36,
+   "close": 162.99,
    "entry": false,
    "exit": true,
-   "rank": -9.8526,
+   "rank": -9.5028,
    "atr": 4.7555,
-   "stop_if_bought": 138.58
+   "stop_if_bought": 139.21
   },
   "XLF": {
    "date": "2026-12-31",
-   "close": 54.8502,
+   "close": 54.9,
    "entry": false,
    "exit": false,
-   "rank": -0.6496,
+   "rank": -0.5594,
    "atr": 0.7664,
-   "stop_if_bought": 51.02
+   "stop_if_bought": 51.07
   },
   "XLE": {
    "date": "2026-12-31",
-   "close": 62.675,
+   "close": 62.74,
    "entry": true,
    "exit": false,
-   "rank": 19.2563,
-   "atr": 1.1874,
-   "stop_if_bought": 56.74
+   "rank": 19.38,
+   "atr": 1.1876,
+   "stop_if_bought": 56.8
   },
   "XLV": {
    "date": "2026-12-31",
-   "close": 179.14,
+   "close": 179.66,
    "entry": true,
    "exit": false,
-   "rank": 10.2661,
+   "rank": 10.5861,
    "atr": 2.7186,
-   "stop_if_bought": 165.55
+   "stop_if_bought": 166.07
   },
   "XLI": {
    "date": "2026-12-31",
-   "close": 164.92,
+   "close": 165.39,
    "entry": false,
    "exit": true,
-   "rank": -9.7885,
-   "atr": 2.7779,
-   "stop_if_bought": 151.03
+   "rank": -9.5314,
+   "atr": 2.7777,
+   "stop_if_bought": 151.5
   },
   "XLY": {
    "date": "2026-12-31",
-   "close": 116.46,
-   "entry": false,
+   "close": 116.83,
+   "entry": true,
    "exit": false,
-   "rank": -0.1136,
-   "atr": 1.941,
-   "stop_if_bought": 106.76
+   "rank": 0.2037,
+   "atr": 1.9411,
+   "stop_if_bought": 107.12
   },
   "XLP": {
    "date": "2026-12-31",
-   "close": 87.735,
+   "close": 87.88,
    "entry": true,
    "exit": false,
-   "rank": 4.9578,
+   "rank": 5.1313,
    "atr": 1.219,
-   "stop_if_bought": 81.64
+   "stop_if_bought": 81.78
   },
   "XLU": {
    "date": "2026-12-31",
-   "close": 42.5951,
+   "close": 42.62,
    "entry": false,
    "exit": true,
-   "rank": -5.4618,
+   "rank": -5.4066,
    "atr": 0.5642,
-   "stop_if_bought": 39.77
+   "stop_if_bought": 39.8
   },
   "XLB": {
    "date": "2026-12-31",
-   "close": 48.925,
+   "close": 48.92,
    "entry": false,
    "exit": true,
-   "rank": -4.7183,
-   "atr": 0.8383,
+   "rank": -4.728,
+   "atr": 0.8381,
    "stop_if_bought": 44.73
   },
   "IWM": {
    "date": "2026-12-31",
-   "close": 259.175,
+   "close": 259.94,
    "entry": false,
    "exit": true,
-   "rank": -12.3241,
+   "rank": -12.0653,
    "atr": 4.3143,
-   "stop_if_bought": 237.6
+   "stop_if_bought": 238.37
   },
   "EFA": {
    "date": "2026-12-31",
-   "close": 98.815,
+   "close": 99.09,
    "entry": false,
    "exit": true,
-   "rank": -4.7354,
-   "atr": 1.1123,
-   "stop_if_bought": 93.25
+   "rank": -4.4703,
+   "atr": 1.1121,
+   "stop_if_bought": 93.53
   },
   "EEM": {
    "date": "2026-12-31",
-   "close": 56.255,
+   "close": 56.42,
    "entry": false,
    "exit": true,
-   "rank": -13.1733,
-   "atr": 1.1705,
-   "stop_if_bought": 50.4
+   "rank": -12.9187,
+   "atr": 1.1701,
+   "stop_if_bought": 50.57
   },
   "TLT": {
    "date": "2026-12-31",
-   "close": 77.885,
+   "close": 77.79,
    "entry": false,
    "exit": true,
-   "rank": -6.6941,
-   "atr": 0.6675,
-   "stop_if_bought": 74.55
+   "rank": -6.8079,
+   "atr": 0.672,
+   "stop_if_bought": 74.43
   },
   "IEF": {
    "date": "2026-12-31",
-   "close": 89.675,
+   "close": 89.62,
    "entry": false,
    "exit": true,
-   "rank": -2.7136,
-   "atr": 0.4045,
-   "stop_if_bought": 87.65
+   "rank": -2.7733,
+   "atr": 0.407,
+   "stop_if_bought": 87.58
   },
   "GLD": {
    "date": "2026-12-31",
-   "close": 327.325,
+   "close": 326.88,
    "entry": false,
    "exit": true,
-   "rank": -13.4359,
+   "rank": -13.5535,
    "atr": 6.4313,
-   "stop_if_bought": 295.17
+   "stop_if_bought": 294.72
   }
  }
 }
